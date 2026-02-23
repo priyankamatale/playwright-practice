@@ -56,7 +56,7 @@ const pm = new PageManager(page)
 
 }
 )
-test.only('Using grid submit parameterized test', async({page}) =>{
+test.only('Using grid submit parameterized use git', async({page}) =>{
     
     const navigation= new NavigationPage(page)
     const submit= new NavigationPageForm(page)
