@@ -45,7 +45,7 @@ test('Using grid submit parameterized', async({page}) =>{
 
 
 })
-test.only('navigation test using git', async({page}) =>{
+test('navigation test using git', async({page}) =>{
 
 const pm = new PageManager(page)
 
@@ -56,3 +56,20 @@ const pm = new PageManager(page)
 
 }
 )
+test.only('Using grid submit parameterized test', async({page}) =>{
+    
+    const navigation= new NavigationPage(page)
+    const submit= new NavigationPageForm(page)
+    const fakerdata = faker.person.fullName()
+    const radomemail=`${fakerdata.replace(' ','')}${faker.number.int(100)}@test.com`
+    //const datepicker1= new DatPickerTest(page)
+    await navigation.formLayout()
+    await submit.usingGridFormLayoutForm(fakerdata,'1245','Option 1')
+    await page.screenshot({path : 'screenshot/grid.png'})
+    await submit.usingInlineFomSbmit(fakerdata,radomemail)
+   // await page.locator('nb-card',{hasText : 'Using the Grid'}).screenshot({path :'screenshot/inline.png'})
+      //await navigation.datepicker()
+      //await datepicker1.SingleDateSelection(5)
+      //await datepicker1.datepickerwithRaange(5,6)
+
+})
