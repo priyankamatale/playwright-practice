@@ -45,7 +45,7 @@ test('Using grid submit parameterized', async({page}) =>{
 
 
 })
-test('navigation test using git', async({page}) =>{
+test('navigation test using git 7', async({page}) =>{
 
 const pm = new PageManager(page)
 
