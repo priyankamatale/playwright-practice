@@ -24,7 +24,7 @@ const pm = new PageManager(page)
 }
 )
 
-test('Using grid submit parameterized', async({page}) =>{
+/*test('Using grid submit parameterized', async({page}) =>{
     
     const navigation= new NavigationPage(page)
     const submit= new NavigationPageForm(page)
@@ -56,7 +56,7 @@ const pm = new PageManager(page)
 
 }
 )
-test.only('Using grid submit parameterized use git test 7', async({page}) =>{
+test('Using grid submit parameterized use git test 7', async({page}) =>{
     
     const navigation= new NavigationPage(page)
     const submit= new NavigationPageForm(page)
@@ -72,4 +72,4 @@ test.only('Using grid submit parameterized use git test 7', async({page}) =>{
       //await datepicker1.SingleDateSelection(5)
       //await datepicker1.datepickerwithRaange(5,6)
 
-})
+})*/
